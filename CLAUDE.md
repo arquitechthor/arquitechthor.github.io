@@ -10,9 +10,9 @@ published from `main`, root folder — every push redeploys). Plain HTML/CSS, no
 dependencies. `.nojekyll` disables Jekyll processing.
 
 Because it's the user site, the account's project sites are served under it:
-`aws-trainer`, `tech-trainer`, `json-formatter` and `emojis` at their own paths, and the profile repo `arquitechthor` at `/arquitechthor/`
+`aws-trainer`, `tech-trainer`, `ai-trainer`, `english-trainer`, `italian-trainer`, `json-formatter` and `emojis` at their own paths, and the profile repo `arquitechthor` at `/arquitechthor/`
 (which only holds a redirect back here — the site briefly lived there). Don't add folders
-named like those repos (`aws-trainer`, `tech-trainer`, `json-formatter`, `emojis`, `arquitechthor`) here — they would shadow those project sites.
+named like those repos (`aws-trainer`, `tech-trainer`, `ai-trainer`, `english-trainer`, `italian-trainer`, `json-formatter`, `emojis`, `arquitechthor`) here — they would shadow those project sites.
 
 `404.html` is the 404 page of the whole domain. Its inline script redirects the old paths of renamed repos
 (2026-12-16): `/aws-cert-study/*` → `/aws-trainer/*`, `/arquitechthor-spider/*` → `/tech-trainer/*`, `/dev-tools/emojis.html`
@@ -20,8 +20,8 @@ named like those repos (`aws-trainer`, `tech-trainer`, `json-formatter`, `emojis
 stop the redirect).
 
 ```
-index.html          # home: #top (Sobre mí hero) → #certificaciones → #conocimiento → #proyectos (intro) → #aws-trainer → #tech-trainer → #kopi → #kopi-chess → #prompt-quest → #herramientas (JSON Formatter + Emojis)
-                    # menu: Inicio · Certificaciones · Conocimiento · "Mis proyectos" dropdown (Todos, AWS Trainer, Tech Trainer, Kopi Tools, Kopi Chess, Prompt Quest, Herramientas)
+index.html          # home: #top (Sobre mí hero) → #certificaciones → #conocimiento → #proyectos (intro) → #aws-trainer → #tech-trainer → #ai-trainer → #english-trainer → #italian-trainer → #kopi → #kopi-chess → #prompt-quest → #herramientas (JSON Formatter + Emojis)
+                    # menu: Inicio · Certificaciones · Conocimiento · "Mis proyectos" dropdown (Todos, AWS Trainer, Tech Trainer, AI Trainer, English Trainer, Italian Trainer, Kopi Tools, Kopi Chess, Prompt Quest, Herramientas)
                     #       · "Aprendizajes de" dropdown (Kopi Chess, Kopi Tools, Prompt Quest); the Kopi Tools, Kopi Chess and Prompt Quest sections have an "Aprendizajes" button
 aprendizajes/       # case studies, one static page per project (kopi-chess, kopi-tools, prompt-quest) — see "Aprendizajes"
 conocimiento.html   # Tema detail page (?tema=<id>), rendered client-side by assets/conocimiento.js — see "Conocimiento"
