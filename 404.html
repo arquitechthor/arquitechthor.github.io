@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página no encontrada — Héctor Guzmán</title>
+<meta name="robots" content="noindex">
+<script>
+  // Webs renombradas el 2026-12-16. GitHub Pages no redirige las rutas de un repo renombrado, así que
+  // este 404 (el de todo arquitechthor.github.io) lleva las direcciones antiguas a las nuevas,
+  // conservando la página, la consulta (?...) y el ancla (#...).
+  (function () {
+    var p = location.pathname;
+    var nuevas = [
+      [/^\/aws-cert-study(\/|$)/, '/aws-trainer/'],
+      [/^\/arquitechthor-spider(\/|$)/, '/tech-trainer/'],
+      [/^\/dev-tools\/emojis\.html$/, '/emojis/'],
+      [/^\/dev-tools\/json-formatter\.html$/, '/json-formatter/'],
+      [/^\/dev-tools(\/|$)/, '/json-formatter/']
+    ];
+    for (var i = 0; i < nuevas.length; i++) {
+      var m = p.match(nuevas[i][0]);
+      if (m) {
+        var resto = p.slice(m[0].length);
+        if (nuevas[i][0].source.indexOf('\\.html') !== -1) resto = '';
+        location.replace(nuevas[i][1] + resto + location.search + location.hash);
+        return;
+      }
+    }
+  })();
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main style="min-height:70vh;display:flex;align-items:center">
+  <div class="container" style="text-align:center">
+    <h1>Página no encontrada</h1>
+    <p>Esta dirección no existe (o ha cambiado de sitio).</p>
+    <p>
+      <a class="btn btn-primary" href="/">Ir al inicio</a>
+      <a class="btn btn-secondary" href="/aws-trainer/">AWS Trainer</a>
+      <a class="btn btn-secondary" href="/tech-trainer/">Tech Trainer</a>
+    </p>
+  </div>
+</main>
+</body>
+</html>

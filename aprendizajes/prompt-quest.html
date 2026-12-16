@@ -34,12 +34,12 @@
         <button class="nav-group-toggle" type="button" aria-expanded="false" aria-controls="navProyectos">Mis proyectos <span aria-hidden="true">▾</span></button>
         <div class="nav-submenu" id="navProyectos">
           <a href="../#proyectos">Todos</a>
-          <a href="../#apuntes-aws">Apuntes AWS</a>
-          <a href="../#tech-spider">Tech Spider</a>
+          <a href="../#aws-trainer">AWS Trainer</a>
+          <a href="../#tech-trainer">Tech Trainer</a>
           <a href="../#kopi">Kopi Tools</a>
           <a href="../#kopi-chess">Kopi Chess</a>
           <a href="../#prompt-quest">Prompt Quest</a>
-          <a href="../#dev-tools">Dev Tools</a>
+          <a href="../#herramientas">Herramientas</a>
         </div>
       </div>
       <div class="nav-group">
@@ -404,7 +404,7 @@ if (policy.rules.length === 0) throw new Error('Política vacía');</code></pre>
           y un plan B. La llamada en sí son diez líneas.</p>
       </div>
       <p class="mas">Bedrock, sus modelos y sus parámetros, explicados en los
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/bedrock.html#prompt-quest">Apuntes AWS: Bedrock</a>.</p>
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/bedrock.html#prompt-quest">AWS Trainer: Bedrock</a>.</p>
     </section>
 
     <section id="motor">
@@ -513,9 +513,9 @@ export class Rng {
           adelantado, publícalo como un <strong>fichero estático en una CDN</strong> y sincroniza con un reloj: es más
           barato, escala solo y no tiene estado que perder.</p>
       </div>
-      <p class="mas">En los Apuntes AWS:
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cloudfront.html#prompt-quest">CloudFront</a> y
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/s3.html#prompt-quest">S3</a>.</p>
+      <p class="mas">En AWS Trainer:
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/cloudfront.html#prompt-quest">CloudFront</a> y
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/s3.html#prompt-quest">S3</a>.</p>
     </section>
 
     <section id="degradacion">
@@ -562,9 +562,9 @@ async processCompile(agentId: string, version: number) {
         <p>Diseña para el día en que el modelo no responda. Una cola que limita la concurrencia, reintentos acotados, una DLQ
           y un plan B «tonto pero fiable» convierten una dependencia externa frágil en un detalle de calidad.</p>
       </div>
-      <p class="mas">En los Apuntes AWS:
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/sqs.html#prompt-quest">SQS</a> y
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/lambda.html#prompt-quest">Lambda</a>.</p>
+      <p class="mas">En AWS Trainer:
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/sqs.html#prompt-quest">SQS</a> y
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/lambda.html#prompt-quest">Lambda</a>.</p>
     </section>
 
     <section id="hexagonal">
@@ -661,7 +661,7 @@ private async mutateState(fn: (s: ArenaState) =&gt; void) {
       <p>Es el mismo patrón que el bloqueo optimista de Kopi Chess en PostgreSQL (<code>where version = ?</code>), con la
         herramienta de DynamoDB. Y fíjate en que el reintento vive en el servicio, no en el adaptador: el puerto solo dice
         «guardé» o «no guardé».</p>
-      <p class="mas">En los Apuntes AWS: <a href="https://arquitechthor.github.io/aws-cert-study/servicios/dynamodb.html#prompt-quest">DynamoDB</a>.</p>
+      <p class="mas">En AWS Trainer: <a href="https://arquitechthor.github.io/aws-trainer/servicios/dynamodb.html#prompt-quest">DynamoDB</a>.</p>
     </section>
 
     <section id="operacion">
@@ -684,11 +684,11 @@ private async mutateState(fn: (s: ArenaState) =&gt; void) {
       </ul>
       <p>Coste orientativo para un evento de 300 participantes, unas 900 estrategias y 640 partidas en 8 horas: entre 0,6 y 7
         USD de IA y menos de 4 USD de infraestructura. Sin uso, prácticamente cero.</p>
-      <p class="mas">En los Apuntes AWS:
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cdk.html#prompt-quest">CDK</a>,
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/eventbridge.html#prompt-quest">EventBridge</a>,
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/secrets-manager.html#prompt-quest">Secrets Manager</a> y
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/budgets.html">Budgets</a>.</p>
+      <p class="mas">En AWS Trainer:
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/cdk.html#prompt-quest">CDK</a>,
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/eventbridge.html#prompt-quest">EventBridge</a>,
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/secrets-manager.html#prompt-quest">Secrets Manager</a> y
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/budgets.html">Budgets</a>.</p>
     </section>
 
     <section id="medir">
@@ -782,48 +782,48 @@ private async mutateState(fn: (s: ArenaState) =&gt; void) {
 
     <section id="profundiza">
       <h2><span class="num">18</span>Profundiza</h2>
-      <p>Los conceptos de esta página tienen su ficha en Tech Spider o en los Apuntes AWS. Las fichas que aún no están
+      <p>Los conceptos de esta página tienen su ficha en Tech Trainer o en AWS Trainer. Las fichas que aún no están
         escritas muestran una página de «próximamente».</p>
       <div class="profundiza">
         <div>
-          <h3>En Tech Spider</h3>
+          <h3>En Tech Trainer</h3>
           <div class="enlaces">
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/temas/llms.html">Large Language Models</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/temas/ai-integration.html">Integración de IA</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/temas/ai-agents.html">Agentes de IA</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/temas/generative-ai.html">IA generativa</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=model-apis">APIs de modelos</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=model-selection">Elegir modelo</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=tokens-context-window">Tokens y ventana de contexto</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=hallucinations">Alucinaciones</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=ai-security-governance">Seguridad de la IA</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=owasp-top-10">OWASP Top 10</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/temas/hexagonal-architecture.html">Arquitectura hexagonal</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=serverless-architecture">Arquitectura serverless</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=event-driven-architecture">Arquitectura orientada a eventos</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/temas/iac.html">Infraestructura como código</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=typescript">TypeScript</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=nodejs">Node.js</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=cost-optimization">Optimización de costes</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=capacity-planning">Planificación de capacidad</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=load-testing">Pruebas de carga</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=websockets">WebSockets</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/temas/llms.html">Large Language Models</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/temas/ai-integration.html">Integración de IA</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/temas/ai-agents.html">Agentes de IA</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/temas/generative-ai.html">IA generativa</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=model-apis">APIs de modelos</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=model-selection">Elegir modelo</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=tokens-context-window">Tokens y ventana de contexto</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=hallucinations">Alucinaciones</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=ai-security-governance">Seguridad de la IA</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=owasp-top-10">OWASP Top 10</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/temas/hexagonal-architecture.html">Arquitectura hexagonal</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=serverless-architecture">Arquitectura serverless</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=event-driven-architecture">Arquitectura orientada a eventos</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/temas/iac.html">Infraestructura como código</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=typescript">TypeScript</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=nodejs">Node.js</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=cost-optimization">Optimización de costes</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=capacity-planning">Planificación de capacidad</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=load-testing">Pruebas de carga</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=websockets">WebSockets</a>
           </div>
         </div>
         <div>
-          <h3>En los Apuntes AWS</h3>
+          <h3>En AWS Trainer</h3>
           <div class="enlaces">
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/bedrock.html#prompt-quest">Bedrock</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/lambda.html#prompt-quest">Lambda</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/sqs.html#prompt-quest">SQS</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/dynamodb.html#prompt-quest">DynamoDB</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/s3.html#prompt-quest">S3</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cloudfront.html#prompt-quest">CloudFront</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/api-gateway.html">API Gateway</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/eventbridge.html#prompt-quest">EventBridge</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cdk.html#prompt-quest">CDK</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/secrets-manager.html#prompt-quest">Secrets Manager</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/budgets.html">Budgets</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/bedrock.html#prompt-quest">Bedrock</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/lambda.html#prompt-quest">Lambda</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/sqs.html#prompt-quest">SQS</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/dynamodb.html#prompt-quest">DynamoDB</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/s3.html#prompt-quest">S3</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/cloudfront.html#prompt-quest">CloudFront</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/api-gateway.html">API Gateway</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/eventbridge.html#prompt-quest">EventBridge</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/cdk.html#prompt-quest">CDK</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/secrets-manager.html#prompt-quest">Secrets Manager</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/budgets.html">Budgets</a>
           </div>
           <h3 style="margin-top:24px">Otros aprendizajes</h3>
           <div class="enlaces">
@@ -847,9 +847,10 @@ private async mutateState(fn: (s: ArenaState) =&gt; void) {
     </div>
     <nav class="footer-sitios" aria-label="Webs de Héctor Guzmán">
       <a href="https://kopitools.link">Kopi Tools</a>
-      <a href="https://arquitechthor.github.io/aws-cert-study/">Apuntes AWS</a>
-      <a href="https://arquitechthor.github.io/arquitechthor-spider/">Tech Spider</a>
-      <a href="https://arquitechthor.github.io/dev-tools/">Dev Tools</a>
+      <a href="https://arquitechthor.github.io/aws-trainer/">AWS Trainer</a>
+      <a href="https://arquitechthor.github.io/tech-trainer/">Tech Trainer</a>
+      <a href="https://arquitechthor.github.io/json-formatter/">JSON Formatter</a>
+      <a href="https://arquitechthor.github.io/emojis/">Emojis</a>
       <a href="../#kopi-chess">Kopi Chess</a>
       <a href="../#prompt-quest">Prompt Quest</a>
       <a href="https://arquitechthor.github.io/" aria-current="true">Arquitechthor</a>

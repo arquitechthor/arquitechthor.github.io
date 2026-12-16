@@ -34,12 +34,12 @@
         <button class="nav-group-toggle" type="button" aria-expanded="false" aria-controls="navProyectos">Mis proyectos <span aria-hidden="true">▾</span></button>
         <div class="nav-submenu" id="navProyectos">
           <a href="../#proyectos">Todos</a>
-          <a href="../#apuntes-aws">Apuntes AWS</a>
-          <a href="../#tech-spider">Tech Spider</a>
+          <a href="../#aws-trainer">AWS Trainer</a>
+          <a href="../#tech-trainer">Tech Trainer</a>
           <a href="../#kopi">Kopi Tools</a>
           <a href="../#kopi-chess">Kopi Chess</a>
           <a href="../#prompt-quest">Prompt Quest</a>
-          <a href="../#dev-tools">Dev Tools</a>
+          <a href="../#herramientas">Herramientas</a>
         </div>
       </div>
       <div class="nav-group">
@@ -174,8 +174,8 @@
           aprobación. La solución fue tratarlas por separado y que aprobar a alguien fuerce también la confirmación cuando
           hace falta.</p>
       </div>
-      <p class="mas">Más en los Apuntes AWS: <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cognito.html#kopi">Cognito</a> y
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/api-gateway.html#kopi">API Gateway</a>.</p>
+      <p class="mas">Más en AWS Trainer: <a href="https://arquitechthor.github.io/aws-trainer/servicios/cognito.html#kopi">Cognito</a> y
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/api-gateway.html#kopi">API Gateway</a>.</p>
     </section>
 
     <section id="tenant">
@@ -215,7 +215,7 @@
           petición</strong>, y aplica el filtro por propietario en el código de cada operación, aunque haya un autorizador
           delante.</p>
       </div>
-      <p class="mas">Cómo diseñar las claves e índices, en los Apuntes AWS: <a href="https://arquitechthor.github.io/aws-cert-study/servicios/dynamodb.html#kopi">DynamoDB</a>.</p>
+      <p class="mas">Cómo diseñar las claves e índices, en AWS Trainer: <a href="https://arquitechthor.github.io/aws-trainer/servicios/dynamodb.html#kopi">DynamoDB</a>.</p>
     </section>
 
     <section id="ficheros">
@@ -255,8 +255,8 @@
           permisos</strong> (URL prefirmadas). Y cuando haya dos caminos para crear algo, haz las escrituras
           <strong>idempotentes y condicionales</strong> para que no se pisen.</p>
       </div>
-      <p class="mas">En los Apuntes AWS: <a href="https://arquitechthor.github.io/aws-cert-study/servicios/s3.html#kopi">S3</a> y
-        <a href="https://arquitechthor.github.io/aws-cert-study/servicios/lambda.html#kopi">Lambda</a>.</p>
+      <p class="mas">En AWS Trainer: <a href="https://arquitechthor.github.io/aws-trainer/servicios/s3.html#kopi">S3</a> y
+        <a href="https://arquitechthor.github.io/aws-trainer/servicios/lambda.html#kopi">Lambda</a>.</p>
     </section>
 
     <section id="lambdas">
@@ -312,7 +312,7 @@
       <p>Con el tiempo, el backend de Kopi se convirtió en una pequeña plataforma que usan otros proyectos:</p>
       <div class="tarjetas">
         <div class="tarjeta"><h4>Conocimiento público</h4><p>Esta web lee las notas de estudio de una API pública sin autenticación, limitada a un único propietario y con CORS restringido a los orígenes permitidos.</p></div>
-        <div class="tarjeta"><h4>Progreso de estudio</h4><p>Apuntes AWS y Tech Spider guardan el progreso en la cuenta Kopi (opcional), con su propio cliente de Cognito.</p></div>
+        <div class="tarjeta"><h4>Progreso de estudio</h4><p>AWS Trainer y Tech Trainer guardan el progreso en la cuenta Kopi (opcional), con su propio cliente de Cognito.</p></div>
         <div class="tarjeta"><h4>Kopi Chess</h4><p>El relé de partidas en línea y el historial en la cuenta (<a href="kopi-chess.html#en-linea">ver el caso</a>), con un API WebSocket para los avisos.</p></div>
         <div class="tarjeta"><h4>Preguntas con IA</h4><p>Una Lambda envía los apuntes a Claude Haiku en Bedrock y devuelve preguntas de repaso.</p></div>
       </div>
@@ -367,35 +367,35 @@
       <h2><span class="num">11</span>Profundiza</h2>
       <div class="profundiza">
         <div>
-          <h3>En los Apuntes AWS</h3>
+          <h3>En AWS Trainer</h3>
           <div class="enlaces">
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cognito.html#kopi">Cognito</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/api-gateway.html#kopi">API Gateway</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/lambda.html#kopi">Lambda</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/dynamodb.html#kopi">DynamoDB</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/s3.html#kopi">S3</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cloudfront.html#kopi">CloudFront</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/ses.html#kopi">SES</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/iam.html#kopi">IAM</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/route-53.html#kopi">Route 53</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/acm.html#kopi">ACM</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/cloudwatch.html#kopi">CloudWatch</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/servicios/bedrock.html#kopi">Bedrock</a>
-            <a href="https://arquitechthor.github.io/aws-cert-study/index.html?kopi=1">Todos los servicios usados en Kopi</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/cognito.html#kopi">Cognito</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/api-gateway.html#kopi">API Gateway</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/lambda.html#kopi">Lambda</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/dynamodb.html#kopi">DynamoDB</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/s3.html#kopi">S3</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/cloudfront.html#kopi">CloudFront</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/ses.html#kopi">SES</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/iam.html#kopi">IAM</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/route-53.html#kopi">Route 53</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/acm.html#kopi">ACM</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/cloudwatch.html#kopi">CloudWatch</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/servicios/bedrock.html#kopi">Bedrock</a>
+            <a href="https://arquitechthor.github.io/aws-trainer/index.html?kopi=1">Todos los servicios usados en Kopi</a>
           </div>
         </div>
         <div>
-          <h3>En Tech Spider</h3>
+          <h3>En Tech Trainer</h3>
           <div class="enlaces">
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=serverless-architecture">Arquitectura serverless</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=oauth2">OAuth 2.0</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=jwt">JWT</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=cost-optimization">Optimización de costes</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=nosql-databases">Bases de datos NoSQL</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=angular">Angular</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=react">React</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=github-actions">GitHub Actions</a>
-            <a href="https://arquitechthor.github.io/arquitechthor-spider/tema.html?id=rest">REST</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=serverless-architecture">Arquitectura serverless</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=oauth2">OAuth 2.0</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=jwt">JWT</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=cost-optimization">Optimización de costes</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=nosql-databases">Bases de datos NoSQL</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=angular">Angular</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=react">React</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=github-actions">GitHub Actions</a>
+            <a href="https://arquitechthor.github.io/tech-trainer/tema.html?id=rest">REST</a>
           </div>
           <h3 style="margin-top:24px">Otros aprendizajes</h3>
           <div class="enlaces">
@@ -419,9 +419,10 @@
     </div>
     <nav class="footer-sitios" aria-label="Webs de Héctor Guzmán">
       <a href="https://kopitools.link">Kopi Tools</a>
-      <a href="https://arquitechthor.github.io/aws-cert-study/">Apuntes AWS</a>
-      <a href="https://arquitechthor.github.io/arquitechthor-spider/">Tech Spider</a>
-      <a href="https://arquitechthor.github.io/dev-tools/">Dev Tools</a>
+      <a href="https://arquitechthor.github.io/aws-trainer/">AWS Trainer</a>
+      <a href="https://arquitechthor.github.io/tech-trainer/">Tech Trainer</a>
+      <a href="https://arquitechthor.github.io/json-formatter/">JSON Formatter</a>
+      <a href="https://arquitechthor.github.io/emojis/">Emojis</a>
       <a href="../#kopi-chess">Kopi Chess</a>
       <a href="../#prompt-quest">Prompt Quest</a>
       <a href="https://arquitechthor.github.io/" aria-current="true">Arquitechthor</a>

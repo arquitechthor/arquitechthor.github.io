@@ -2,7 +2,7 @@
 
 Página personal de Héctor Guzmán (arquitechthor): sobre mí, enlaces a
 [Kopi Tools](https://kopitools.link) y a los
-[Apuntes AWS](https://arquitechthor.github.io/aws-cert-study/), y certificaciones vigentes.
+[AWS Trainer](https://arquitechthor.github.io/aws-trainer/), y certificaciones vigentes.
 
 **https://arquitechthor.github.io/**
 

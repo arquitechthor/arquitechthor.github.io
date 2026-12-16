@@ -1,6 +1,6 @@
 /* ============================================================
    Héctor Guzmán (arquitechthor) — arquitechthor.github.io
-   Misma paleta que kopi-web y aws-cert-study (derivada de la
+   Misma paleta que kopi-web y aws-trainer (derivada de la
    mascota de Kopi: cian, violeta y magenta sobre azul casi negro)
    para que los tres sitios se sientan de la misma familia.
    ============================================================ */
@@ -208,7 +208,7 @@ p { color: var(--text-muted); margin: 0 0 16px; }
   .about-links { justify-content: center; }
 }
 
-/* ── Proyectos (Apuntes AWS / Kopi Tools / Kopi Chess) ───── */
+/* ── Proyectos (AWS Trainer / Kopi Tools / Kopi Chess) ───── */
 /* Presentación de los proyectos: una franja más baja, con el fondo alternativo
    (--bg-alt, por su posición) que la separa de las secciones de proyecto. */
 section.projects-intro { padding: 72px 0; }
@@ -231,7 +231,7 @@ section.projects-intro { padding: 72px 0; }
 }
 .project-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
-/* Tarjeta de las certificaciones que cubre aws-cert-study, en lugar de una imagen. */
+/* Tarjeta de las certificaciones que cubre aws-trainer, en lugar de una imagen. */
 .cert-codes {
   width: 100%; max-width: 360px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
 }
@@ -431,7 +431,7 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 .footer-brand { font-size: 13.5px; color: var(--text-faint); }
 .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .footer-links a { font-size: 13.5px; color: var(--text-muted); }
-/* Línea común de webs al final del pie (igual en kopi-web, aws-cert-study y arquitechthor.github.io) */
+/* Línea común de webs al final del pie (igual en kopi-web, aws-trainer y arquitechthor.github.io) */
 .footer-sitios {
   flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
   margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13.5px;
@@ -443,7 +443,7 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 /* ── Aprendizajes (aprendizajes/*.html) ──────────────────── */
 /* Casos de estudio de cada proyecto: cabecera, índice lateral fijo (en móvil, desplegable
    arriba), texto largo con bloques de código, avisos, diagramas hechos con cajas y enlaces
-   para profundizar en Tech Spider y Apuntes AWS. assets/aprendizajes.js colorea el código y
+   para profundizar en Tech Trainer y AWS Trainer. assets/aprendizajes.js colorea el código y
    marca en el índice la sección que se está leyendo. */
 .cs-hero { padding: 64px 0 48px; background: var(--gradient-radial), var(--bg); border-bottom: 1px solid var(--border); }
 .cs-hero h1 { font-size: clamp(32px, 5vw, 50px); }
@@ -586,7 +586,7 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 .lecciones h4 { margin: 0 0 6px; font-size: 16px; color: var(--text); }
 .cs-doc .lecciones p { margin: 0; font-size: 15px; }
 
-/* Profundiza: enlaces a Tech Spider y Apuntes AWS. */
+/* Profundiza: enlaces a Tech Trainer y AWS Trainer. */
 .profundiza { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
 @media (max-width: 760px) { .profundiza { grid-template-columns: minmax(0, 1fr); } }
 .profundiza h3 { margin: 0 0 12px; font-size: 16px; }

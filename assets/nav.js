@@ -1,5 +1,5 @@
 /**
- * Menú de navegación móvil — misma lógica que kopi-web y aws-cert-study. Alterna la
+ * Menú de navegación móvil — misma lógica que kopi-web y aws-trainer. Alterna la
  * clase .nav-links-open (los estilos del panel desplegable viven en styles.css) y mantiene
  * aria-expanded en sincronía para lectores de pantalla.
  */
@@ -45,7 +45,7 @@
 })();
 
 /**
- * Enlace activo del menú (igual en kopi-web, aws-cert-study y arquitechthor.github.io).
+ * Enlace activo del menú (igual en kopi-web, aws-trainer y arquitechthor.github.io).
  * Los enlaces a otra página pueden llevar aria-current="page" en el HTML. Los enlaces a una
  * sección de esta misma página (#id) reciben aria-current="location" mientras esa sección
  * está a la vista; styles.css los resalta igual que al pasar el ratón.
