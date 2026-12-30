@@ -64,7 +64,7 @@
     <span class="eyebrow">Aprendizajes de · Kopi Tools</span>
     <h1><span class="gradient-text">Kopi Tools</span>, un caso de estudio de serverless en AWS</h1>
     <p class="cs-lead">
-      Kopi Tools es mi suite personal (metas, agenda, notas, enlaces, vídeos, fotos, documentos y una base de
+      Kopi Tools es mi suite personal (metas, agenda, notas, hábitos, enlaces, vídeos de YouTube y una base de
       conocimiento pública), en la web y en Android. Es también donde aprendo AWS con servicios de verdad: no hay ni un
       servidor encendido, y cuesta un par de dólares al mes. Su código no es público, pero las decisiones de arquitectura
       sí se pueden contar, y son la parte que más enseña.
@@ -105,12 +105,12 @@
 
     <section id="que-es">
       <h2><span class="num">01</span>Qué es y por qué estudiarlo</h2>
-      <p>Kopi Tools empezó como una galería familiar de fotos y vídeos y fue creciendo: hoy tiene metas, agenda con
-        recordatorios, notas, logros, hábitos, lista de la compra, análisis FODA, enlaces, vídeos de YouTube, documentos y
-        una sección <strong>Conocimiento</strong> con notas de estudio públicas (la que se ve en la portada de esta web).
+      <p>Kopi Tools empezó como una galería de fotos y vídeos y fue creciendo: hoy tiene metas, agenda con
+        recordatorios, notas, logros, hábitos, lista de la compra, análisis FODA, enlaces y vídeos de YouTube. Su mismo backend
+        guarda las notas de estudio públicas de <strong>Conocimiento</strong> (las que se ven en la portada de esta web).
         Cada usuario ve solo sus datos, sin anuncios ni seguimiento.</p>
       <p>Como caso de estudio, lo valioso es que resuelve con servicios gestionados de AWS los problemas que tiene
-        <strong>cualquier aplicación real</strong>: registro y aprobación de usuarios, aislamiento de datos entre usuarios,
+        <strong>cualquier aplicación real</strong>: registro de usuarios, aislamiento de datos entre usuarios,
         ficheros de varios gigas, varios clientes (web, Android, otras webs, una aplicación de escritorio) y un coste que no
         crece si nadie la usa. Es un proyecto de aprendizaje: prioriza construir con AWS «de verdad» y mantener el coste
         cerca de cero, no la escala empresarial, y lo dice abiertamente en su documentación.</p>
@@ -166,16 +166,15 @@
           que protege el intercambio del código de autorización sin necesitarlo.</li>
         <li><strong>API Gateway valida el JWT</strong> (firma y caducidad) antes de invocar cualquier Lambda: ninguna Lambda
           ejecuta código para un usuario no autenticado.</li>
-        <li><strong>Altas con aprobación</strong>: un <em>trigger</em> de Cognito (<em>Pre-Sign-Up</em>) desactiva la
-          autoconfirmación y avisa al administrador por SES. Hasta que un administrador lo aprueba, el usuario no pertenece a
-          ningún grupo y la API le responde «tu cuenta está pendiente de aprobación».</li>
+        <li><strong>Registro libre</strong>: el usuario confirma su correo con un código y ya puede entrar. Un <em>trigger</em>
+          de Cognito (<em>Pre-Sign-Up</em>) avisa al administrador por SES, solo a título informativo. Hasta diciembre de 2026
+          cada alta necesitaba la aprobación de un administrador.</li>
       </ul>
       <div class="callout">
         <span class="callout-titulo">Un matiz que costó un error</span>
-        <p>En Cognito, el <strong>estado</strong> de un usuario (¿confirmó su correo?) y su <strong>rol</strong> (¿lo aprobó
-          un administrador?, es decir, su grupo) son cosas independientes. Confundirlas provocó un fallo real en el flujo de
-          aprobación. La solución fue tratarlas por separado y que aprobar a alguien fuerce también la confirmación cuando
-          hace falta.</p>
+        <p>En Cognito, el <strong>estado</strong> de un usuario (¿confirmó su correo?) y su <strong>rol</strong> (su grupo) son
+          cosas independientes. Cuando las altas necesitaban aprobación, confundirlas provocó un fallo real. La solución fue
+          tratarlas por separado.</p>
       </div>
       <p class="mas">Más en AWS Trainer: <a href="https://arquitechthor.github.io/aws-trainer/servicios/cognito.html#kopi">Cognito</a> y
         <a href="https://arquitechthor.github.io/aws-trainer/servicios/api-gateway.html#kopi">API Gateway</a>.</p>
